@@ -46,7 +46,7 @@
   figure: /overview_figs/motionmem.svg
   original: /overview_figs/motionmem.svg
   alt: "MotionMEM overview: self-supervised motion tokens provide a compact memory for vision-language-action policies."
-  webpage_pending: true
+  webpage: https://hongzefu.github.io/motionmem/
   paper_pdf: null
   code_pending: true
   abstract: >-

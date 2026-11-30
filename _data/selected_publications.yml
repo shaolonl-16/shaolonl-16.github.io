@@ -41,7 +41,7 @@
 - id: motionmem
   title: "MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies"
   url: https://arxiv.org/abs/2611.36715
-  authors: 'Hongze Fu\*, **Shaolong Li\***, Byeongju Woo, Yinpei Dai, Yunhao Luo, Joyce Chai, and Nima Fazeli'
+  authors: 'Hongze Fu\*, **Shaolong Li\***, Byeongju Woo, Yunhao Luo, Yinpei Dai, Joyce Chai, and Nima Fazeli'
   venue: "*Preprint*."
   label: Preprint
   figure: /overview_figs/motionmem.svg

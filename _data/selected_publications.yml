@@ -30,11 +30,11 @@
     video priors to robust and efficient control.
   abstract_source: https://shaolonl-16.github.io/leanwam/
   bibtex: |-
-    @unpublished{liLeanWAM,
-      title = {{LeanWAM}: Learning Latent World Action Models from Frozen Video Models},
-      author = {Li, Shaolong and Fu, Hongze and Chai, Joyce and Dai, Yinpei},
-      note = {Preprint},
-      url = {https://shaolonl-16.github.io/leanwam/}
+    @article{li2026leanwam,
+      title={LeanWAM: Learning Latent World Action Models from Frozen Video Models},
+      author={Li, Shaolong and Fu, Hongze and Chai, Joyce and Dai, Yinpei},
+      journal={arXiv preprint arXiv:2611.31740},
+      year={2026}
     }
   bibtex_source: Manuscript title and author list; arXiv metadata pending.
 
@@ -47,26 +47,20 @@
   original: /overview_figs/motionmem.svg
   alt: "MotionMEM overview: self-supervised motion tokens provide a compact memory for vision-language-action policies."
   webpage: https://hongzefu.github.io/motionmem/
-  paper_pdf: null
+  paper_pdf: https://arxiv.org/pdf/2611.36715
   code_pending: true
   abstract: >-
-    Vision-language-action (VLA) policies that need memory typically keep a sparse set of past frames.
-    Such frames record what the scene looked like at the sampled instants but not how it changed between
-    them. We ask how much extra memory a policy needs to recover what happened between frames, and find
-    that very little suffices. We present MotionMEM, which adds a narrow motion channel beside the frame
-    memory: a small self-supervised motion encoder, built on a frozen video VAE, compresses each
-    33-frame window into a single token. On RoboMME, adding at most 96 motion tokens to 512 frame tokens
-    raises average success from 30.7% to 37.3%, with only 13.9 motion tokens used per episode on
-    average. Pooling frozen video latents into one token at the same budget reaches 35.5% and falls 8 to
-    19 points behind on tasks that depend on the order of events, so the compression itself must be
-    learned. The learned tokens are also inspectable: linear probes decode task progress from the
-    policy's hidden states more accurately than under frame-only memory.
+    Robot manipulation often requires memory of earlier events, such as how many objects have been placed into a bin. A common memory for vision-language-action policies is a sparse set of sampled past frames. However, frames miss what happens between the sampled instants, and denser sampling raises the computational cost with every added frame. We introduce MotionMEM, which augments the frame memory with self-supervised motion tokens that record the changes between the sampled frames. A motion encoder, built on a frozen video VAE, summarizes each completed window of video into a single token. It is trained to reconstruct the rest of a window from its first frame, so the token captures what changed rather than appearance. On four motion-centric tasks derived from RoboMME, with the memory injected by modulation, adding frames to π0.5 stops helping at 45% success, even with eight times the memory. In contrast, MotionMEM reaches 54% with about one sixth of those tokens. Frozen video features and an encoder trained by the action loss alone do not close this gap. The gain carries over to context injection on the same tasks, and to the 16 general memory tasks of RoboMME.
   abstract_source: Author-provided abstract.
   bibtex: |-
-    @unpublished{fuMotionMEM,
-      title = {{MotionMEM}: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies},
-      author = {Fu, Hongze and Li, Shaolong and Woo, Byeongju and Dai, Yinpei and Luo, Yunhao and Chai, Joyce and Fazeli, Nima},
-      note = {Preprint}
+    @misc{fu2026motionmem,
+      title={MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies}, 
+      author={Hongze Fu and Shaolong Li and Byeongju Woo and Yunhao Luo and Yinpei Dai and Joyce Chai and Nima Fazeli},
+      year={2026},
+      eprint={2611.36715},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.36715}, 
     }
   bibtex_source: Manuscript title and author list; arXiv metadata pending.
 

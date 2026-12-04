@@ -85,7 +85,7 @@ analytics:
 author:
   name             : "Shaolong Li (李少龙)"
   avatar           : "profile.png"
-  avatar_hover     : "profile-hover.jpg" # Optional About hover photo, stored in images/.
+  avatar_hover     : "profile-hover.png" # Optional About hover photo, stored in images/.
   bio              : "M.S. in CSE @ UMich."
   location         : "Ann Arbor, Michigan"
   #pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"

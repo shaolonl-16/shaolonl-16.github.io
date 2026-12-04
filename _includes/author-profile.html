@@ -11,7 +11,7 @@
     {% assign hover_avatar_file = site.static_files | where: 'path', hover_avatar_path | first %}
   {% endif %}
   <div class="author__avatar">
-    <span class="author__avatar-frame"{% if hover_avatar_file %} data-avatar-swap role="img" aria-label="{{ author.name | escape }}"{% endif %}></span>
+    <span class="author__avatar-frame"{% if hover_avatar_file %} data-avatar-swap role="img" aria-label="{{ author.name | escape }}"{% endif %}>
       {% if author.avatar contains "://" %}
         <img class="author__avatar-primary" src="{{ author.avatar }}" alt="{{ author.name | escape }}">
       {% else %}

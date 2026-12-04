@@ -22,7 +22,7 @@ My research interests include:
 
 1. **Embodied AI & Robot Learning:** World Action Models (WAM), Vision-Language-Action (VLA) models, agentic robotics, in-context learning, generative policies (e.g., diffusion and flow policies), embodied memory, and 3D perception.
 2. **Foundation Models & Agents**: language and multimodal models, reasoning and planning, tool use, video generation, and efficient training and inference.
-3. **Reinforcement Learning.**: multi-agent RL and RL fine-tuning of LLMs.
+3. **Reinforcement Learning**: multi-agent RL and RL fine-tuning of LLMs.
 
 </div>
 

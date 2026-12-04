@@ -2,6 +2,17 @@
 (() => {
   "use strict";
 
+  document.querySelectorAll("[data-avatar-swap]").forEach(frame => {
+    const alternate = frame.querySelector(".author__avatar-secondary");
+    const enableSwap = () => {
+      if (!alternate.naturalWidth) return;
+      frame.classList.add("is-ready");
+      frame.tabIndex = 0;
+    };
+    alternate.addEventListener("load", enableSwap, { once: true });
+    if (alternate.complete) enableSwap();
+  });
+
   const news = document.querySelector(".news-scroll");
   if (news) {
     const rows = Array.from(news.querySelectorAll(".news-item"));

@@ -5,13 +5,22 @@
 {% endif %}
 
 <div itemscope itemtype="http://schema.org/Person">
-
+  {% assign hover_avatar_file = nil %}
+  {% if page.url == '/' and author.avatar_hover and author.avatar_hover != '' %}
+    {% assign hover_avatar_path = author.avatar_hover | prepend: '/images/' %}
+    {% assign hover_avatar_file = site.static_files | where: 'path', hover_avatar_path | first %}
+  {% endif %}
   <div class="author__avatar">
-    {% if author.avatar contains "://" %}
-    	<img src="{{ author.avatar }}" alt="{{ author.name }}">
-    {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
-    {% endif %}
+    <span class="author__avatar-frame"{% if hover_avatar_file %} data-avatar-swap role="img" aria-label="{{ author.name | escape }}"{% endif %}></span>
+      {% if author.avatar contains "://" %}
+        <img class="author__avatar-primary" src="{{ author.avatar }}" alt="{{ author.name | escape }}">
+      {% else %}
+        <img class="author__avatar-primary" src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ author.name | escape }}">
+      {% endif %}
+      {% if hover_avatar_file %}
+        <img class="author__avatar-secondary" src="{{ hover_avatar_path | prepend: base_path }}" alt="" aria-hidden="true" decoding="async">
+      {% endif %}
+    </span>
   </div>
 
   <div class="author__content">

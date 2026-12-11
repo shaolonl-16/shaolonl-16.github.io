@@ -17,7 +17,7 @@ I am a second-year M.S. student in Computer Science and Engineering at the [Univ
 
 <!-- My goal is to build general-purpose robots that reason deliberately yet act in real time. Large pretrained models, from reasoning models to video generators, encode rich knowledge about the world, but they are often too slow to run inside a robot's control loop. My research asks what a policy actually needs from these models. -->
 
-My goal is to build general-purpose robots that draw on the knowledge and reasoning of foundation models while acting reliably in real time. Large pretrained models, from reasoning models to video generators, encode rich priors about the world, but they are often too slow to run directly inside a robot's high-frequency control loop. My research asks what a policy actually needs from these models. Building on this, I am interested in how embodied agents can turn foundation-model capabilities into fast, reusable skills, and how agent-generated data, simulation, and world models can scale robot learning.
+My goal is to build general-purpose robots that draw on the knowledge and reasoning of foundation models while acting reliably in real time. Large pretrained models, from reasoning models to video generators, encode rich priors about the world, but they are often too slow for high-frequency control. My research asks what a policy actually needs from these models. Building on this, I am interested in how embodied agents can turn foundation-model capabilities into fast, reusable skills, and how agent-generated data, simulation, and world models can scale robot learning.
 
 More broadly, my research interests include:
 <div class="research-interests-wrapper" markdown="1">

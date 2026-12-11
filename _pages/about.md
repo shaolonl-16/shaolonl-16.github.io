@@ -22,7 +22,7 @@ My goal is to build general-purpose robots that draw on the knowledge and reason
 More broadly, my research interests include:
 <div class="research-interests-wrapper" markdown="1">
 
-1. **Embodied AI & Robot Learning**: VLA models, WAMs, agentic robotics, in-context learning, embodied memory, generative policies, simulation, and 3D perception.
+1. **Embodied AI & Robot Learning**: VLA models, WAMs, agentic robotics, in-context learning, embodied memory, generative policies, and 3D perception.
 2. **Foundation Models & Agents**: language and multimodal models, video generation, agent harnesses, and efficient training and inference.
 3. **Reinforcement Learning**: RL for robot policies and foundation-model agents, as well as multi-agent RL.
 

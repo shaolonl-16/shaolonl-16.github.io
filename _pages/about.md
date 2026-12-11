@@ -13,16 +13,18 @@ redirect_from:
 <!-- I am currently spending a gap year doing research and internships before starting the M.S. in Computer Science and Engineering at the University of Michigan, Ann Arbor (Fall 2025). -->
 <!-- Previously, I worked as a Research Assistant at UNC-Chapel Hill, advised by [Prof. Huaxiu Yao](https://www.huaxiuyao.io/). Before that, I conducted research at Tsinghua University under the supervision of [Prof. Longbo Huang](https://people.iiis.tsinghua.edu.cn/~huang/). -->
 
-I am a 2nd-year M.S. student in Computer Science and Engineering at the [University of Michigan](https://umich.edu/), advised by [Prof. Joyce Y. Chai](https://web.eecs.umich.edu/~chaijy/) in the [SLED Lab](https://sled.eecs.umich.edu/). I work on embodied AI and robot learning, with a focus on vision-language-action (VLA) models, world action models (WAMs) and agentic robotics.
+I am a second-year M.S. student in Computer Science and Engineering at the [University of Michigan](https://umich.edu/), advised by [Prof. Joyce Y. Chai](https://web.eecs.umich.edu/~chaijy/) in the [SLED Lab](https://sled.eecs.umich.edu/). I work on embodied AI and robot learning, focusing on vision-language-action (VLA) models and world action models (WAMs). More recently, I have been exploring agentic robotics.
 
-My goal is to build general-purpose robots that reason deliberately yet act in real time. Large pretrained models, from reasoning models to video generators, encode rich knowledge about the world, but they are often too slow to run inside a robot's control loop. My research asks what a policy actually needs from these models.
+<!-- My goal is to build general-purpose robots that reason deliberately yet act in real time. Large pretrained models, from reasoning models to video generators, encode rich knowledge about the world, but they are often too slow to run inside a robot's control loop. My research asks what a policy actually needs from these models. -->
 
-My research interests include:
+My goal is to build general-purpose robots that draw on the knowledge and reasoning of foundation models while acting reliably in real time. Large pretrained models, from reasoning models to video generators, encode rich priors about the world, but they are often too slow to run directly inside a robot's high-frequency control loop. My research asks what a policy actually needs from these models. Building on this, I am interested in how embodied agents can turn foundation-model capabilities into fast, reusable skills, and how agent-generated data, simulation, and world models can scale robot learning.
+
+More broadly, my research interests include:
 <div class="research-interests-wrapper" markdown="1">
 
-1. **Embodied AI & Robot Learning:** World Action Models (WAM), Vision-Language-Action (VLA) models, agentic robotics, in-context learning, generative policies (e.g., diffusion and flow policies), embodied memory, and 3D perception.
-2. **Foundation Models & Agents**: language and multimodal models, reasoning and planning, tool use, video generation, and efficient training and inference.
-3. **Reinforcement Learning**: multi-agent RL and RL fine-tuning of LLMs.
+1. **Embodied AI & Robot Learning**: VLA models, WAMs, agentic robotics, in-context learning, embodied memory, generative policies, simulation, and 3D perception.
+2. **Foundation Models & Agents**: language and multimodal models, video generation, agent harnesses, and efficient training and inference.
+3. **Reinforcement Learning**: RL for robot policies and foundation-model agents, as well as multi-agent RL.
 
 </div>
 

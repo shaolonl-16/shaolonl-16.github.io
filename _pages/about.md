@@ -28,6 +28,6 @@ More broadly, my research interests include:
 
 </div>
 
-Previously, I worked with [Prof. Yongchao Chen](https://yongchao98.github.io/YongchaoChen/) and [Prof. Lichao Sun](https://lichao-sun.github.io/). Before that, I worked with [Prof. Huaxiu Yao](https://www.huaxiuyao.io/) at [UNC-Chapel Hill](https://www.unc.edu/). I am also grateful to [Prof. Longbo Huang](https://people.iiis.tsinghua.edu.cn/~huang/) for guiding my early research at [IIIS, Tsinghua University](https://iiis.tsinghua.edu.cn/en/#page3).
+Previously, I worked with [Prof. Yongchao Chen](https://yongchao98.github.io/YongchaoChen/) (then at [MIT LIDS](https://lids.mit.edu/)) and [Prof. Lichao Sun](https://lichao-sun.github.io/) of [Lehigh University](https://engineering.lehigh.edu/cse). Before that, I worked with [Prof. Huaxiu Yao](https://www.huaxiuyao.io/) at [UNC-Chapel Hill](https://www.unc.edu/). I am also grateful to [Prof. Longbo Huang](https://people.iiis.tsinghua.edu.cn/~huang/) for guiding my early research at [IIIS, Tsinghua University](https://iiis.tsinghua.edu.cn/en/#page3).
 
 **I am applying to Ph.D. programs for Fall 2027.** Feel free to reach out if you would like to chat about research!
